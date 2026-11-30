@@ -14,7 +14,7 @@
 | **Semestre / Grupo** | 2026-3 · 6° "K" |
 | **Profesor(es)** | Muñoz Quintero Dante Adolfo |
 | **Integrantes** | Alejo Rocher Ulises Alfredo · Ramirez Garcia Daniel |
-| **Repositorio** | https://github.com/UlisesDev-10/Simulador_Gestor_Proceso_SO |
+| **Repositorio** | [https://github.com/dacode100/Simulador_Gestor_Proceso_SO.git](https://github.com/dacode100/Simulador_Gestor_Proceso_SO.git) |
 | **Fecha de entrega** | 30 noviembre 2026 |
 
 *El presente documento constituye el entregable técnico y de demostración funcional del proyecto integrador para la materia de Sistemas Operativos. Incluye los objetivos, el diseño arquitectónico, los fragmentos comentados del código fuente real en Rust, las capturas de demostración funcional, las conclusiones del equipo y las referencias consultadas.*
